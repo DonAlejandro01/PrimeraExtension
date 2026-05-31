@@ -12,12 +12,20 @@
   "activationEvents": [],
   "main": "./extension.js",
   "contributes": {
-    //Aquí se guardan los comandos y sus funciones
-    "commands": [{
-      //El primero hace el llamado de la funcion y el segundo es el nombre que se muestra en la paleta de comandos
-      "command": "helloworld-extension.helloWorld",
-      "title": "Hello World"
-    }]
+    "commands": [
+      {
+        "command": "helloworld-extension.helloWorld",
+        "title": "Hello World"
+      },
+      {
+        "command": "pantalla-extension.viewWebview",
+        "title": "Mostrar Webview"
+      },
+      {
+        "command": "Tiempo-extension.showTime",
+        "title": "Mostrar Tiempo"
+      }
+    ]
   },
   "scripts": {
     "lint": "eslint .",
