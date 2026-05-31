@@ -1,0 +1,35 @@
+{
+  "name": "helloworld-extension",
+  "displayName": "HelloWorld-Extension",
+  "description": "Practico de Extension",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.120.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    //Aquí se guardan los comandos y sus funciones
+    "commands": [{
+      //El primero hace el llamado de la funcion y el segundo es el nombre que se muestra en la paleta de comandos
+      "command": "helloworld-extension.helloWorld",
+      "title": "Hello World"
+    }]
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.120.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "eslint": "^9.39.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
